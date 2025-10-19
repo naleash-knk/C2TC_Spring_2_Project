@@ -1,0 +1,58 @@
+.App {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  padding: 20px;
+  background: #f5f5fa;
+  min-height: 100vh;
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #6b4b9a;
+}
+
+.main-container {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+/* --- POPUP MESSAGE STYLES --- */
+.popup {
+  position: fixed; /* Keep it visible even when scrolling */
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%); /* Center horizontally */
+  z-index: 1000; /* Ensure it's on top of other content */
+  
+  /* Styling for the notification box */
+  background-color: #5b3780; /* Darker purple, matching form button */
+  color: white;
+  padding: 15px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  font-weight: bold;
+  font-size: 1.05rem;
+  letter-spacing: 0.5px;
+  animation: fadeIn 0.3s ease-out, fadeOut 0.3s ease-in 2.7s forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    top: 0px;
+  }
+  to {
+    opacity: 1;
+    top: 20px;
+  }
+}
+
+@keyframes fadeOut {
+  to {
+    opacity: 0;
+    top: 0px;
+  }
+}
